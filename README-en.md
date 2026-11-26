@@ -1,30 +1,35 @@
 <div align="right">
-  <a href="README.md">FR</a> | <strong>EN</strong>
+  <a href="README.md">FR</a> · <strong>EN</strong>
 </div>
 
 <a href="https://angyseguy.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=2000&color=8cb4ff&vCenter=true&width=750&lines=Hi,+I'm+Angy+aka+Illumye.;3rd-year+CS+Student.;Passionate+about+system+programming." alt="Typing text" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=2500&color=8CB4FF&vCenter=true&width=600&lines=Hi,+I'm+Angy.;Master's+student+in+CS,+Bordeaux." />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=2500&color=3D6FD6&vCenter=true&width=600&lines=Hi,+I'm+Angy.;Master's+student+in+CS,+Bordeaux." alt="Hi, I'm Angy. Master's student in CS, Bordeaux." />
+  </picture>
 </a>
 
-**3rd-year Computer Science Student** at the University of Bordeaux.
+**First-year Master's student in Computer Science** at the University of Bordeaux, and co-founder of [KAE Lab](https://github.com/KAE-Lab), the non-profit behind UKit.
 
-I am particularly interested in system programming, game engine development, and modern web engineering.
+I like understanding what happens under the hood: systems programming, software architecture, and polished interfaces on top.
 
-* **Current Focus**: Developing the code generation phase of an OCaml compiler and designing the architecture of a full-stack application using Spring Boot and Vue.js.
-* **Tech Stack**: ![C](https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![OCaml](https://img.shields.io/badge/OCaml-%23ec6847.svg?style=for-the-badge&logo=ocaml&logoColor=white) ![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Astro](https://img.shields.io/badge/astro-%23ff5d01.svg?style=for-the-badge&logo=astro&logoColor=white) ![Spring Boot](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![Vue.js](https://img.shields.io/badge/vuejs-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)
+<img src="https://skillicons.dev/icons?i=c,cpp,java,ocaml,ts,react,vue,spring,astro" alt="C, C++, Java, OCaml, TypeScript, React, Vue, Spring, Astro" />
 
-Contact: [angy@kaelab.dev](mailto:angy@kaelab.dev) | [Portfolio](https://angyseguy.com)
+## Projects
 
----
-
-## Main Projects
-
-| Project | Technologies | Description |
+| Project | Description | Stack |
 | :--- | :--- | :--- |
-| **[Net Puzzle Game](https://angy-seguy.emi.u-bordeaux.fr/net-a22-zt94km/)** | `C`, `SDL`, `Wasm` | Puzzle game clone ported to the browser via WebAssembly and Emscripten. |
-| **[UKit ](https://ukit-bordeaux.fr)** | `React`, `TypeScript` | Companion web application designed for students of the University of Bordeaux. |
-| **Compiler** | `OCaml` | Design and development of a complete compiler (academic project). |
-| **UBGarden** | `Java` | Garden management game including the development of a graphical interface. |
+| **[UKit](https://github.com/KAE-Lab/UKit)** | The companion app for students in Bordeaux, on [iOS and Android](https://ukit-bordeaux.fr). Over 2,100 active users. | React Native, TypeScript |
+| **[Net](https://github.com/kln-mltre/net-a22)** | The Net puzzle in C: SDL2 interface, level generator, backtracking solver and a [playable web version](https://angy-seguy.emi.u-bordeaux.fr/net-a22-zt94km/). | C, SDL2, WebAssembly |
+| **[m3h gallery](https://github.com/kln-mltre/m3h-gallery)** | Client-server app that finds images by visual similarity. A course project we took further on our own (interface, extra features). Code coming soon. | Spring Boot, Vue, PostgreSQL |
+
+Also: [kit](https://github.com/Illumye/kit), a single-header toolkit for C11 and C++17 · [autoclicker](https://github.com/Illumye/autoclicker), an autoclicker for Wayland.
+
+[angy@kaelab.dev](mailto:angy@kaelab.dev) · [angyseguy.com](https://angyseguy.com)
 
 <br>
-<img src="https://spotify-recently-played-readme.vercel.app/api?user=s_angy&unique=true" alt="Recently played tracks on Spotify">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://spotify-github-profile.kittinanx.com/api/view?uid=s_angy&theme=spotify-embed&mode=dark" />
+  <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=s_angy&theme=spotify-embed&mode=light" alt="Currently or last played track on Spotify" width="460" />
+</picture>
