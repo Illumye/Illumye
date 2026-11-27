@@ -21,7 +21,7 @@ I like understanding what happens under the hood: systems programming, software 
 | :--- | :--- | :--- |
 | **[UKit](https://github.com/KAE-Lab/UKit)** | The companion app for students in Bordeaux, on [iOS and Android](https://ukit-bordeaux.fr). Over 2,100 active users. | React Native, TypeScript |
 | **[Net](https://github.com/kln-mltre/net-a22)** | The Net puzzle in C: SDL2 interface, level generator, backtracking solver and a [playable web version](https://angy-seguy.emi.u-bordeaux.fr/net-a22-zt94km/). | C, SDL2, WebAssembly |
-| **[m3h gallery](https://github.com/kln-mltre/m3h-gallery)** | Client-server app that finds images by visual similarity. A course project we took further on our own (interface, extra features). Code coming soon. | Spring Boot, Vue, PostgreSQL |
+| **[Souffleur](https://github.com/Illumye/souffleur)** | A real-time shared teleprompter: the same script scrolls to the same place on every screen in a room, computer or phone. | TypeScript, React, Cloudflare Workers |
 
 Also: [kit](https://github.com/Illumye/kit), a single-header toolkit for C11 and C++17 · [autoclicker](https://github.com/Illumye/autoclicker), an autoclicker for Wayland.
 

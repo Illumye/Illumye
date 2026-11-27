@@ -21,7 +21,7 @@ J'aime comprendre ce qui se passe sous le capot : programmation système, archit
 | :--- | :--- | :--- |
 | **[UKit](https://github.com/KAE-Lab/UKit)** | L'application compagnon des étudiants bordelais, sur [iOS et Android](https://ukit-bordeaux.fr). Plus de 2 100 utilisateurs actifs. | React Native, TypeScript |
 | **[Net](https://github.com/kln-mltre/net-a22)** | Le puzzle Net en C : interface SDL2, générateur de niveaux, solveur par backtracking et [version web jouable](https://angy-seguy.emi.u-bordeaux.fr/net-a22-zt94km/). | C, SDL2, WebAssembly |
-| **[m3h gallery](https://github.com/kln-mltre/m3h-gallery)** | Application client-serveur qui retrouve des images par similarité visuelle. Un projet de cours repris à notre façon (interface, ajouts). Code bientôt en ligne. | Spring Boot, Vue, PostgreSQL |
+| **[Souffleur](https://github.com/Illumye/souffleur)** | Un prompteur partagé en temps réel : le même script défile au même endroit sur tous les écrans d'une salle, ordinateur ou téléphone. | TypeScript, React, Cloudflare Workers |
 
 Aussi : [kit](https://github.com/Illumye/kit), une boîte à outils C11/C++17 en un seul header · [autoclicker](https://github.com/Illumye/autoclicker), un autoclicker pour Wayland.
 
